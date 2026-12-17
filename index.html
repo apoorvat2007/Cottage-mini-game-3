@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flora: My Bouquet!</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Emilys+Candy&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <h1>Make your own bouquet!</h1>
+        <img class="sticker" id="stickerbunny" src="images/bunny holding a bouquet.png">
+        <img class="sticker" id="stickerbow" src="images/pinkbow.jpg">
+    </header>
+
+   
+    <div id="screen-builder" class="screen active">
+        <div class="builder-container">
+
+          
+            <div class="options-column">
+
+                <div id="step1" class="step-panel active selection">
+                    <h2>Select fresh blooms!</h2>
+                    <div class="options-grid">
+                        <button class="option" data-flower="images/orchids.jpg"><img src="images/orchids.jpg" alt="Orchid">Orchids</button>
+                        <button class="option" data-flower="images/rose.jpg"><img src="images/rose.jpg" alt="Rose">Red Rose</button>
+                        <button class="option" data-flower="images/tulip.webp"><img src="images/tulip.webp" alt="Tulip">Tulip</button>
+                        <button class="option" data-flower="images/daisyy.png"><img src="images/daisyy.png" alt="Daisy">Daisy</button>
+                        <button class="option" data-flower="images/pink-lily.png"><img src="images/pink-lily.png" alt="Pink Lily">Pink Lily</button>
+                        <button class="option" data-flower="images/sunflower.png"><img src="images/sunflower.png" alt="Sunflower">Sunflower</button>
+                    </div>
+                </div>
+
+                <div id="step2" class="step-panel selection">
+                    <h2>Pick a bow!</h2>
+                    <div class="options-grid">
+                        <button class="option" data-bow="images/red-bow.jpg"><img src="images/red-bow.jpg" alt="Red Bow">Red Bow</button>
+                        <button class="option" data-bow="images/blue-bow.png"><img src="images/blue-bow.png" alt="Blue Bow">Blue Bow</button>
+                        <button class="option" data-bow="images/green-bow.png"><img src="images/green-bow.png" alt="Green Bow">Green Bow</button>
+                        <button class="option" data-bow="images/purple-bow.png"><img src="images/purple-bow.png" alt="Purple Bow">Purple Bow</button>
+                        <button class="option" data-bow="images/yellow-bow.png"><img src="images/yellow-bow.png" alt="Yellow Bow">Yellow Bow</button>
+                        <button class="option" data-bow="images/pink-bow.png"><img src="images/pink-bow.png" alt="Pink Bow">Pink Bow</button>
+                    </div>
+                </div>
+
+            </div>
+
+           
+            <div class="preview-column">
+                <div class="workspace" id="workspace">
+                    <div class="workspace-tools">
+                        <button id="mirrorBtn">↔ Mirror</button>
+                        <button id="rotateBtn">↻ Rotate</button>
+                        <button id="deleteBtn">✕ Delete</button>
+                    </div>
+                </div>
+
+                
+                <div class="workspace-nav">
+                    <button class="next-button back-btn" id="navBack">← Go Back</button>
+                    <button class="next-button" id="navNext">Next →</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+  
+    <div id="screen-note-prompt" class="screen">
+        <div class="prompt-inner">
+            <h2>Your bouquet is ready! </h2>
+            <p class="prompt-text">Would you like to add a note or poem?</p>
+            <div class="prompt-buttons">
+                <button class="next-button" id="writeNoteBtn"> Write a note</button>
+                <button class="next-button back-btn" id="skipNoteBtn">Skip → Just share</button>
+            </div>
+        </div>
+    </div>
+
+   
+    <div id="screen-final" class="screen">
+        <div class="final-inner">
+            <h2>Here's your bouquet! </h2>
+            <a id="bouquetDownload" download="my-bouquet.png">
+                <img id="finalBouquetImage" alt="Click to download your bouquet">
+            </a>
+            <p class="download-hint">Click the bouquet to download it!</p>
+            <div class="share-row">
+                <input id="shareLink" type="text" readonly placeholder="Share link will appear here">
+                <button id="copyLinkBtn" class="next-button">Copy Link</button>
+            </div>
+            <p id="copyStatus"></p>
+            <button id="startOverBtn" class="next-button back-btn">Start Over</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
